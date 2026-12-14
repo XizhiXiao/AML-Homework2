@@ -1,0 +1,23 @@
+Question: Calculate (92 - 76). Show your steps.
+Solution:
+(92 - 76)
+= 16
+Answer: 16
+
+Question: Calculate (18 + (13 + 13)). Show your steps.
+Solution:
+(18 + (13 + 13))
+= (18 + 26)
+= 44
+Answer: 44
+
+Question: Calculate (8 + 14) * 6 - 9. Show your steps.
+Solution:
+(8 + 14) * 6 - 9
+= 22 * 6 - 9
+= 132 - 9
+= 123
+Answer: 123
+
+Question: {question}
+Solution:

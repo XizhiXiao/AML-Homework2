@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+external/
+runs/
+*.pt
+*.pth
+*.bin
+HW2/arithmetic/unified_v2/raw/
+HW2/arithmetic/unified_v2/data/
+*.aux
+*.log
+*.out
+*.listing

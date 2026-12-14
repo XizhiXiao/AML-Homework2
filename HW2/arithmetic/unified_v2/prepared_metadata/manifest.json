@@ -1,0 +1,45 @@
+{
+  "tokenizer_sha256": "59ce8a8d3f58070a7f217242cea0f03dff9a0902a71aa8c1baba595f4ae8c692",
+  "raw_manifest_sha256": "6d4d280f6ba85d08b44c3e4f420d391f4983449884789d0d53460f965b9f556b",
+  "splits": {
+    "train_pool": {
+      "n": 50000,
+      "sha256": "fa21c73b1f227218320a771a01040bf456a9b913a5e56f735731e11211d23205"
+    },
+    "validation": {
+      "n": 2500,
+      "sha256": "6b444c5b57a8f27f1a14142c4faef9a599f8e117b900cc24d8c7b9956466316d"
+    },
+    "test": {
+      "n": 5000,
+      "sha256": "95fef3058b9b4ccb7d7eeb8d14bcc41ceb37818e90d1aac3d00e83c66ae84f32"
+    },
+    "test_ood": {
+      "n": 3000,
+      "sha256": "c6188c56515dfd45777833a15489d6b2d1e712a4cba0b051cb39f357f78e2428"
+    }
+  },
+  "lengths": {
+    "train_pool": {
+      "max_full": 135,
+      "max_response": 97,
+      "mean_full": 72.08702
+    },
+    "validation": {
+      "max_full": 132,
+      "max_response": 94,
+      "mean_full": 70.6832
+    },
+    "test": {
+      "max_full": 132,
+      "max_response": 94,
+      "mean_full": 70.6718
+    },
+    "test_ood": {
+      "max_full": 253,
+      "max_response": 201,
+      "mean_full": 182.561
+    }
+  },
+  "truncated": 0
+}
